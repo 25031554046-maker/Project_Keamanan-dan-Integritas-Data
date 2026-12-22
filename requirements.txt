@@ -1,0 +1,10 @@
+cryptography>=42
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+notebook>=7.0
+ipykernel>=6.29
+# Opsional (tercantum di panduan; tidak dipakai notebook ini):
+# bcrypt
+# argon2-cffi
+# PyJWT

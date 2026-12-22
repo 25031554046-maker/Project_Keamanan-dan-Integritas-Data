@@ -1,0 +1,10 @@
+serangan,V-hash,V-hmac,V-ttd,V-ttd+jangkar
+A1 ubah nilai,1.0,1.0,1.0,1.0
+A2 hapus,1.0,1.0,1.0,1.0
+A3 sisip,1.0,1.0,1.0,1.0
+A4 tukar,1.0,1.0,1.0,1.0
+A5 recompute tanpa kunci,0.0,1.0,1.0,1.0
+A6 recompute + kunci HMAC,0.0,0.0,1.0,1.0
+A7 truncation,0.0,0.0,1.0,1.0
+P1 truncation + hapus checkpoint,0.0,0.0,0.0,1.0
+Kontrol (tanpa serangan),0.0,0.0,0.0,0.0

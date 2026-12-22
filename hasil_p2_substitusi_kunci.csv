@@ -1,0 +1,5 @@
+skenario auditor,hasil
+"pakai public key PALSU (dari penyerang), tanpa pinning",LOLOS
+"pakai public key PALSU, dengan pinning sidik jari",terdeteksi
+pakai public key ASLI bendahara,terdeteksi
+pemeriksa internal dengan kunci HMAC asli (public key palsu),terdeteksi
